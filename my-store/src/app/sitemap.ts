@@ -18,7 +18,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.3,
   }));
   // 📰 المدونة: صفحات الشبكات + المقالات (محتوى ثابت)
-  const hubs = NETWORKS.map((n) => ({ url: `${SITE_URL}/blog/network/${n.slug}`, changeFrequency: "weekly" as const, priority: 0.8 }));
+  // تاريخ آخر تحديث حقيقي = أحدث مقال في الشبكة
+  const dateOf = (d: string) => new Date(`${d}T12:00:00Z`);
+  const latest = (list: typeof ARTICLES) => dateOf(list.map((x) => x.updated ?? x.published).sort().at(-1) ?? "2026-11-01");
+  const hubs = NETWORKS.map((n) => ({ url: `${SITE_URL}/blog/network/${n.slug}`, lastModified: latest(ARTICLES.filter((x) => x.network === n.slug)), changeFrequency: "weekly" as const, priority: 0.8 }));
+  const blogIndex = core.find((c) => c.url === `${SITE_URL}/blog`);
+  if (blogIndex) Object.assign(blogIndex, { lastModified: latest(ARTICLES) });
   const articles = ARTICLES.map((a) => ({
     url: `${SITE_URL}/blog/${a.slug}`,
     lastModified: new Date(`${a.updated ?? a.published}T12:00:00Z`),
