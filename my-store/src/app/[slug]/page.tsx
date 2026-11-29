@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const data = await getPublicLandingPage(slug);
   if (!data) return { title: "Not found" };
   const { page } = data;
-  const description = page.seoDescription || page.tagline || page.bio?.slice(0, 160) || undefined;
+  const description = page.seoDescription || page.tagline || page.bio?.slice(0, 160) || autoDescription(page);
   return {
     title: page.seoTitle || page.title,
     description,
@@ -32,6 +32,15 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     openGraph: { title: page.seoTitle || page.title, description, type: "website" }, // الصورة من opengraph-image.tsx
     twitter: { card: "summary_large_image", title: page.seoTitle || page.title, description },
   };
+}
+
+/** وصف تلقائي عند غياب الوصف والنبذة (Google يحتاج وصفاً لكل صفحة) — بلغة الصفحة */
+function autoDescription(page: { title: string; language: string; offers: { status: string; storeName: string | null; brand: { name: string } | null }[] }) {
+  const stores = [...new Set(page.offers.filter((o) => o.status === "PUBLISHED").map((o) => o.brand?.name || o.storeName?.trim()).filter((x): x is string => !!x))].slice(0, 3);
+  const list = stores.join(", ");
+  if (page.language === "ar") return `${page.title}: منتجات مختارة بعناية${list ? ` من ${list}` : ""} مع مراجعات صادقة وأفضل العروض.`;
+  if (page.language === "fr") return `${page.title} : une sélection de produits${list ? ` ${list}` : ""} avec des avis honnêtes et les meilleures offres.`;
+  return `${page.title}: hand-picked products${list ? ` from ${list}` : ""} with honest reviews and the best deals.`;
 }
 
 export default async function LandingPageView({ params, searchParams }: Props) {
