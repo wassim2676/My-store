@@ -43,25 +43,25 @@ export default function FaqExplorer({ groups, labels }: { groups: FaqGroup[]; la
   return (
     <div>
       {/* 🔎 البحث */}
-      <div className="relative mx-auto max-w-2xl">
-        <Search className="pointer-events-none absolute start-5 top-1/2 h-5 w-5 -translate-y-1/2 text-white/40" />
+      <div className="relative mx-auto max-w-xl">
+        <Search className="pointer-events-none absolute start-4 top-1/2 h-4 w-4 -translate-y-1/2 text-white/40" />
         <input
           type="search"
           value={query}
           onChange={(e) => setQuery(e.target.value)}
           placeholder={labels.search}
           aria-label={labels.search}
-          className="h-16 w-full rounded-full border border-white/10 bg-white/[0.04] pe-14 ps-14 text-base text-white shadow-[0_20px_60px_-30px_rgba(0,0,0,0.9)] outline-none transition placeholder:text-white/35 focus:border-amber-300/50 focus:bg-white/[0.06] focus:ring-4 focus:ring-amber-300/10 [&::-webkit-search-cancel-button]:hidden"
+          className="h-12 w-full rounded-xl border border-white/[0.1] bg-[#0E1117] pe-12 ps-11 text-[15px] text-white outline-none transition placeholder:text-white/35 hover:border-white/[0.18] focus:border-amber-300/60 focus:ring-[3px] focus:ring-amber-300/10 [&::-webkit-search-cancel-button]:hidden"
         />
         {query && (
-          <button type="button" onClick={() => setQuery("")} aria-label="Clear" className="absolute end-4 top-1/2 flex h-8 w-8 -translate-y-1/2 items-center justify-center rounded-full text-white/50 hover:bg-white/10 hover:text-white">
+          <button type="button" onClick={() => setQuery("")} aria-label="Clear" className="absolute end-3 top-1/2 flex h-7 w-7 -translate-y-1/2 items-center justify-center rounded-full text-white/50 hover:bg-white/10 hover:text-white">
             <X className="h-4 w-4" />
           </button>
         )}
       </div>
       {q && <p className="mt-4 text-center text-sm text-white/45">{labels.results.replace("{count}", String(count))}</p>}
 
-      <div className="mt-16 grid gap-12 lg:grid-cols-[250px_minmax(0,1fr)] lg:gap-16">
+      <div className="mt-12 grid gap-12 lg:grid-cols-[250px_minmax(0,1fr)] lg:gap-16">
         {/* 🧭 المواضيع */}
         <aside className="hidden lg:block">
           <nav className="sticky top-24" aria-label={labels.browse}>

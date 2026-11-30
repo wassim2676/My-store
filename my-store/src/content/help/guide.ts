@@ -82,6 +82,7 @@ export const LIB_UI: Record<string, L> = {
   helpIntro: { en: "Step-by-step answers for building, growing and managing your page.", fr: "Des réponses pas à pas pour créer, développer et gérer votre page.", ar: "إجابات خطوة بخطوة لبناء صفحتك وتنميتها وإدارتها." },
   search: { en: "Search help articles", fr: "Rechercher dans l'aide", ar: "ابحث في مقالات المساعدة" },
   noResults: { en: "No articles match your search.", fr: "Aucun article ne correspond à votre recherche.", ar: "لا توجد مقالات مطابقة لبحثك." },
+  popularShort: { en: "Popular:", fr: "Populaires :", ar: "الأكثر بحثاً:" },
   popular: { en: "Popular articles", fr: "Articles populaires", ar: "المقالات الأكثر قراءة" },
   browse: { en: "Browse by topic", fr: "Parcourir par thème", ar: "تصفّح حسب الموضوع" },
   articles: { en: "articles", fr: "articles", ar: "مقالات" },

@@ -30,12 +30,12 @@ export default async function FaqPage() {
 
       <section className="relative overflow-hidden">
         <Glow />
-        <div className="relative mx-auto max-w-[1280px] px-4 pb-24 pt-16 sm:px-6 sm:pt-24 lg:px-8">
+        <div className="relative mx-auto max-w-[1280px] px-4 pb-24 pt-14 sm:px-6 sm:pt-16 lg:px-8">
           <div className="mx-auto max-w-3xl text-center">
-            <h1 className="font-serif text-[40px] font-semibold leading-[1.05] tracking-tight sm:text-6xl">{t("title")}</h1>
-            <p className="mx-auto mt-5 max-w-xl text-lg leading-relaxed text-white/55">{t("intro")}</p>
+            <h1 className="font-serif text-4xl font-semibold leading-[1.08] tracking-tight sm:text-5xl">{t("title")}</h1>
+            <p className="mx-auto mt-4 max-w-xl text-base leading-relaxed text-white/55 sm:text-lg">{t("intro")}</p>
           </div>
-          <div className="mt-12">
+          <div className="mt-9">
             <FaqExplorer groups={groups} labels={{ search: t("searchPlaceholder"), browse: t("browse"), results: t("results"), noResults: t("noResults") }} />
           </div>
         </div>

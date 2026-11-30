@@ -32,7 +32,7 @@ export default function HelpSearch({ items, placeholder, empty, size = "lg" }: {
 
   return (
     <div ref={box} className="relative" onBlur={(e) => { if (!box.current?.contains(e.relatedTarget as Node)) setOpen(false); }}>
-      <Search className={`pointer-events-none absolute start-5 top-1/2 -translate-y-1/2 text-white/40 ${lg ? "h-5 w-5" : "h-4 w-4"}`} />
+      <Search className={`pointer-events-none absolute top-1/2 h-4 w-4 -translate-y-1/2 text-white/40 ${lg ? "start-4" : "start-3.5"}`} />
       <input
         type="search"
         value={q}
@@ -40,10 +40,10 @@ export default function HelpSearch({ items, placeholder, empty, size = "lg" }: {
         onFocus={() => setOpen(true)}
         placeholder={placeholder}
         aria-label={placeholder}
-        className={`w-full rounded-full border border-white/10 bg-white/[0.05] text-white outline-none transition placeholder:text-white/35 focus:border-amber-300/50 focus:bg-white/[0.07] focus:ring-4 focus:ring-amber-300/10 [&::-webkit-search-cancel-button]:hidden ${lg ? "h-16 pe-14 ps-14 text-base shadow-[0_24px_60px_-30px_rgba(0,0,0,0.9)]" : "h-11 pe-10 ps-12 text-sm"}`}
+        className={`w-full rounded-xl border border-white/[0.1] bg-[#0E1117] text-white outline-none transition placeholder:text-white/35 hover:border-white/[0.18] focus:border-amber-300/60 focus:ring-[3px] focus:ring-amber-300/10 [&::-webkit-search-cancel-button]:hidden ${lg ? "h-12 pe-12 ps-11 text-[15px]" : "h-10 pe-10 ps-10 text-sm"}`}
       />
       {q && (
-        <button type="button" onClick={() => setQ("")} aria-label="Clear" className="absolute end-4 top-1/2 flex h-7 w-7 -translate-y-1/2 items-center justify-center rounded-full text-white/50 hover:bg-white/10 hover:text-white">
+        <button type="button" onClick={() => setQ("")} aria-label="Clear" className="absolute end-3 top-1/2 flex h-7 w-7 -translate-y-1/2 items-center justify-center rounded-full text-white/50 hover:bg-white/10 hover:text-white">
           <X className="h-4 w-4" />
         </button>
       )}
