@@ -1,0 +1,111 @@
+import type { GuideStage, L } from "./types";
+
+// ==================== 🧭 دليل الأفلييت: مسار من 6 مراحل ====================
+export const GUIDE_STAGES: GuideStage[] = [
+  {
+    id: "join",
+    title: { en: "Join affiliate programs", fr: "Rejoindre des programmes d'affiliation", ar: "انضم إلى برامج الأفلييت" },
+    intro: { en: "Every commission starts with an approved program. Apply to the stores your audience already buys from, and keep your account details safe.", fr: "Chaque commission commence par un programme approuvé. Postulez auprès des boutiques où votre audience achète déjà et gardez vos identifiants en sécurité.", ar: "كل عمولة تبدأ ببرنامج مقبول. قدّم على المتاجر التي يشتري منها جمهورك أصلاً، واحفظ بيانات حساباتك بأمان." },
+    tasks: [
+      { en: "Apply to Amazon Associates or another program that fits your niche", fr: "Postuler à Amazon Associates ou à un autre programme adapté à votre niche", ar: "قدّم على Amazon Associates أو برنامج آخر يناسب مجالك" },
+      { en: "Declare the platforms where you'll share links (Instagram, TikTok, your page…)", fr: "Déclarer les plateformes où vous partagerez vos liens (Instagram, TikTok, votre page…)", ar: "صرّح بالمنصات التي ستشارك فيها الروابط (إنستغرام، تيك توك، صفحتك…)" },
+      { en: "Generate your first affiliate links from the program dashboard", fr: "Générer vos premiers liens affiliés depuis le tableau de bord du programme", ar: "أنشئ أول روابط أفلييت من لوحة البرنامج" },
+    ],
+    help: ["affiliate-rules"],
+    blog: ["amazon-associates-approval-guide", "walmart-affiliate-program-guide", "target-partners-affiliate-program-guide"],
+  },
+  {
+    id: "niche",
+    title: { en: "Choose your niche and audience", fr: "Choisir votre niche et votre audience", ar: "اختر مجالك وجمهورك" },
+    intro: { en: "Focused pages earn more trust than pages that mix everything. Pick one audience you understand and become their go-to source.", fr: "Une page ciblée inspire plus confiance qu'une page qui mélange tout. Choisissez une audience que vous comprenez et devenez sa référence.", ar: "الصفحات المركّزة تكسب ثقة أكبر من الصفحات التي تخلط كل شيء. اختر جمهوراً تفهمه وكن مرجعه الأول." },
+    tasks: [
+      { en: "Write one sentence describing who your page is for", fr: "Écrire une phrase qui décrit à qui s'adresse votre page", ar: "اكتب جملة واحدة تصف لمن صفحتك" },
+      { en: "List the 3 product categories you'll focus on", fr: "Lister les 3 catégories de produits sur lesquelles vous vous concentrerez", ar: "حدّد 3 فئات منتجات ستركّز عليها" },
+      { en: "Check which stores sell those products best", fr: "Vérifier quelles boutiques vendent le mieux ces produits", ar: "تحقّق من المتاجر الأفضل في بيع هذه المنتجات" },
+    ],
+    help: [],
+    blog: ["best-amazon-products-to-promote", "best-target-products-to-promote", "best-sephora-products-to-promote"],
+  },
+  {
+    id: "build",
+    title: { en: "Build your page", fr: "Construire votre page", ar: "ابنِ صفحتك" },
+    intro: { en: "Your page is your storefront. Give it a clear name, a recognizable look and the disclosure your programs require.", fr: "Votre page est votre vitrine. Donnez-lui un nom clair, une identité reconnaissable et la mention exigée par vos programmes.", ar: "صفحتك هي واجهة متجرك. امنحها اسماً واضحاً وهوية مميّزة والإفصاح الذي تشترطه برامجك." },
+    tasks: [
+      { en: "Create your page and choose a short, memorable link", fr: "Créer votre page et choisir un lien court et facile à retenir", ar: "أنشئ صفحتك واختر رابطاً قصيراً سهل التذكّر" },
+      { en: "Pick a theme, an accent color, your avatar and a cover", fr: "Choisir un thème, une couleur d'accent, votre avatar et une couverture", ar: "اختر ثيماً ولون تمييز وصورتك الشخصية وغلافاً" },
+      { en: "Set your page language and keep the disclosure visible", fr: "Définir la langue de la page et garder la mention visible", ar: "اضبط لغة الصفحة وأبقِ الإفصاح ظاهراً" },
+    ],
+    help: ["create-your-page", "customize-design", "language-and-disclosure"],
+    blog: [],
+  },
+  {
+    id: "offers",
+    title: { en: "Add products and write honest reviews", fr: "Ajouter des produits et rédiger des avis honnêtes", ar: "أضف المنتجات واكتب مراجعات صادقة" },
+    intro: { en: "Fewer, better picks convert better. Explain who each product is for, list real pros and cons and give a clear verdict.", fr: "Moins de produits, mais mieux choisis, convertissent mieux. Expliquez à qui s'adresse chaque produit, listez vrais points forts et faibles, et donnez un verdict clair.", ar: "اختيارات أقل وأفضل تحقق مبيعات أكثر. وضّح لمن كل منتج، واذكر مزايا وعيوباً حقيقية، وقدّم حكماً واضحاً." },
+    tasks: [
+      { en: "Add your first 5 offers with good images", fr: "Ajouter vos 5 premières offres avec de belles images", ar: "أضف أول 5 عروض بصور جيدة" },
+      { en: "Write a short review for each, plus a full review for your best pick", fr: "Rédiger un avis court pour chacune, et un avis complet pour votre meilleure offre", ar: "اكتب مراجعة قصيرة لكل عرض، ومراجعة كاملة لأفضل اختيار" },
+      { en: "Feature your top offers so they appear first", fr: "Mettre en avant vos meilleures offres pour qu'elles apparaissent en premier", ar: "ميّز أفضل عروضك لتظهر أولاً" },
+    ],
+    help: ["add-an-offer", "write-great-reviews", "organize-offers"],
+    blog: ["how-to-write-tech-reviews-that-sell"],
+  },
+  {
+    id: "traffic",
+    title: { en: "Bring visitors to your page", fr: "Attirer des visiteurs sur votre page", ar: "اجلب الزوار إلى صفحتك" },
+    intro: { en: "Share your link where your audience already spends time, and publish articles that bring free visitors from Google.", fr: "Partagez votre lien là où votre audience passe déjà du temps, et publiez des articles qui attirent des visiteurs gratuits depuis Google.", ar: "شارك رابطك حيث يقضي جمهورك وقته، وانشر مقالات تجلب زواراً مجانيين من Google." },
+    tasks: [
+      { en: "Put your page link in your social bios", fr: "Mettre le lien de votre page dans vos bios", ar: "ضع رابط صفحتك في نبذات حساباتك" },
+      { en: "Share the tagged link made for each platform", fr: "Partager le lien suivi prévu pour chaque plateforme", ar: "شارك الرابط الموسوم المخصّص لكل منصة" },
+      { en: "Publish your first article answering a real question in your niche", fr: "Publier un premier article qui répond à une vraie question de votre niche", ar: "انشر أول مقال يجيب عن سؤال حقيقي في مجالك" },
+    ],
+    help: ["share-links-qr", "write-an-article", "seo-basics"],
+    blog: ["promote-amazon-affiliate-links-social-media", "promote-walmart-deals-social-media", "promote-etsy-products-pinterest-instagram"],
+  },
+  {
+    id: "measure",
+    title: { en: "Measure, improve and stay compliant", fr: "Mesurer, améliorer et rester conforme", ar: "قِس وطوّر والتزم بالقواعد" },
+    intro: { en: "Check your numbers every week, double down on what works and keep your affiliate accounts safe.", fr: "Consultez vos chiffres chaque semaine, misez sur ce qui fonctionne et protégez vos comptes affiliés.", ar: "راجع أرقامك كل أسبوع، وضاعف ما ينجح، وحافظ على أمان حساباتك." },
+    tasks: [
+      { en: "Review views, clicks and traffic sources once a week", fr: "Consulter vues, clics et sources de trafic une fois par semaine", ar: "راجع المشاهدات والنقرات ومصادر الزيارات مرة أسبوعياً" },
+      { en: "Replace offers that get no clicks and move winners to the top", fr: "Remplacer les offres sans clics et remonter les plus performantes", ar: "استبدل العروض التي لا تحصل على نقرات وارفع الناجحة للأعلى" },
+      { en: "Turn on bot protection and review your compliance habits", fr: "Activer la protection anti-robots et revoir vos bonnes pratiques de conformité", ar: "فعّل حماية الروبوتات وراجع عادات الالتزام لديك" },
+    ],
+    help: ["read-your-stats", "audience-protection", "affiliate-rules"],
+    blog: ["amazon-associates-rules-mistakes", "amazon-associates-commission-rates"],
+  },
+];
+
+// ==================== 🌍 نصوص الواجهة ====================
+export const LIB_UI: Record<string, L> = {
+  helpTitle: { en: "How can we help?", fr: "Comment pouvons-nous vous aider ?", ar: "كيف يمكننا مساعدتك؟" },
+  helpIntro: { en: "Step-by-step answers for building, growing and managing your page.", fr: "Des réponses pas à pas pour créer, développer et gérer votre page.", ar: "إجابات خطوة بخطوة لبناء صفحتك وتنميتها وإدارتها." },
+  search: { en: "Search help articles", fr: "Rechercher dans l'aide", ar: "ابحث في مقالات المساعدة" },
+  noResults: { en: "No articles match your search.", fr: "Aucun article ne correspond à votre recherche.", ar: "لا توجد مقالات مطابقة لبحثك." },
+  popular: { en: "Popular articles", fr: "Articles populaires", ar: "المقالات الأكثر قراءة" },
+  browse: { en: "Browse by topic", fr: "Parcourir par thème", ar: "تصفّح حسب الموضوع" },
+  articles: { en: "articles", fr: "articles", ar: "مقالات" },
+  viewAll: { en: "View all", fr: "Tout voir", ar: "عرض الكل" },
+  help: { en: "Help Center", fr: "Centre d'aide", ar: "مركز المساعدة" },
+  steps: { en: "Steps", fr: "Étapes", ar: "الخطوات" },
+  tips: { en: "Good to know", fr: "Bon à savoir", ar: "معلومة مفيدة" },
+  related: { en: "Related articles", fr: "Articles liés", ar: "مقالات ذات صلة" },
+  openDashboard: { en: "Open in dashboard", fr: "Ouvrir dans le tableau de bord", ar: "افتح في لوحة التحكم" },
+  stillTitle: { en: "Still need help?", fr: "Besoin d'aide supplémentaire ?", ar: "ما زلت تحتاج مساعدة؟" },
+  stillText: { en: "Our team usually replies within one business day.", fr: "Notre équipe répond généralement sous un jour ouvré.", ar: "يرد فريقنا عادةً خلال يوم عمل واحد." },
+  contact: { en: "Contact us", fr: "Nous contacter", ar: "تواصل معنا" },
+  faq: { en: "Read the FAQ", fr: "Lire la FAQ", ar: "اقرأ الأسئلة الشائعة" },
+  topics: { en: "Topics", fr: "Thèmes", ar: "المواضيع" },
+  guideTitle: { en: "The affiliate marketing guide", fr: "Le guide de l'affiliation", ar: "دليل التسويق بالعمولة" },
+  guideIntro: { en: "Six stages from your first application to a page that earns. Tick each task as you go — your progress is saved on this device.", fr: "Six étapes, de votre première candidature à une page qui rapporte. Cochez chaque tâche au fur et à mesure : votre progression est enregistrée sur cet appareil.", ar: "ست مراحل من أول طلب انضمام إلى صفحة تحقق أرباحاً. أشّر على كل مهمة أثناء تقدّمك، ويُحفظ تقدّمك على هذا الجهاز." },
+  progress: { en: "Your progress", fr: "Votre progression", ar: "تقدّمك" },
+  stage: { en: "Stage", fr: "Étape", ar: "المرحلة" },
+  tasksDone: { en: "tasks done", fr: "tâches terminées", ar: "مهام منجزة" },
+  howTo: { en: "How-to articles", fr: "Articles pratiques", ar: "مقالات تطبيقية" },
+  reading: { en: "Recommended reading", fr: "Lectures recommandées", ar: "قراءات مقترحة" },
+  reset: { en: "Reset progress", fr: "Réinitialiser", ar: "إعادة الضبط" },
+  start: { en: "Create your free page", fr: "Créer ma page gratuite", ar: "أنشئ صفحتك مجاناً" },
+  done: { en: "Completed", fr: "Terminé", ar: "مكتمل" },
+  readyTitle: { en: "Ready to put it into practice?", fr: "Prêt à passer à la pratique ?", ar: "مستعد للتطبيق؟" },
+  readyText: { en: "Create your page for free and follow the checklist right from your dashboard.", fr: "Créez votre page gratuitement et suivez la liste directement depuis votre tableau de bord.", ar: "أنشئ صفحتك مجاناً واتبع قائمة الخطوات من لوحة التحكم مباشرة." },
+};

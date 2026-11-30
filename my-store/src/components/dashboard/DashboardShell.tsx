@@ -11,6 +11,7 @@ import {
 import LanguageSwitcher from "@/components/shared/LanguageSwitcher";
 import CopyLink from "./CopyLink";
 import VerifyEmailBanner from "./VerifyEmailBanner";
+import DashboardNotices from "./DashboardNotices";
 import Logo from "@/components/shared/Logo";
 import NotificationBell from "@/components/notifications/NotificationBell";
 import PendingToast from "./PendingToast";
@@ -201,13 +202,15 @@ export default function DashboardShell({
           </div>
         </header>
         <main className="min-w-0 flex-1 px-4 py-6 sm:px-8 sm:py-8 [&_.grid>*]:min-w-0">
+          <DashboardNotices>
           {unverifiedEmail && <VerifyEmailBanner email={unverifiedEmail} />}
           {isMember && team.pending > 0 && (
-            <Link href="/dashboard/team" className="mb-5 flex items-center gap-2 rounded-xl border border-amber-400/20 bg-amber-400/[0.05] px-4 py-2.5 text-xs text-amber-100/80 hover:bg-amber-400/[0.08]">
+            <Link href="/dashboard/team" className="flex items-center gap-2 rounded-xl border border-amber-400/20 bg-amber-400/[0.05] px-4 py-2.5 text-xs text-amber-100/80 hover:bg-amber-400/[0.08]">
               <Users className="h-3.5 w-3.5 text-amber-300" />
               {t("team.memberPendingBanner", { count: team.pending })}
             </Link>
           )}
+          </DashboardNotices>
           {children}
           <PendingToast />
         </main>

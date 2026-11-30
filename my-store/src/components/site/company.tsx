@@ -16,11 +16,10 @@ export function Glow({ className = "" }: { className?: string }) {
 }
 
 /** عنوان قسم: سطر صغير ذهبي + عنوان كبير + وصف */
-export function SectionTitle({ eyebrow, title, text, center = false }: { eyebrow?: string; title: string; text?: string; center?: boolean }) {
+export function SectionTitle({ title, text, center = false }: { eyebrow?: string; title: string; text?: string; center?: boolean }) {
   return (
     <div className={center ? "mx-auto max-w-3xl text-center" : "max-w-3xl"}>
-      {eyebrow && <p className="text-[12px] font-semibold uppercase tracking-[0.22em] text-amber-300/90">{eyebrow}</p>}
-      <h2 className="mt-3 font-serif text-3xl font-semibold leading-[1.1] tracking-tight sm:text-[44px]">{title}</h2>
+      <h2 className="font-serif text-3xl font-semibold leading-[1.1] tracking-tight sm:text-[44px]">{title}</h2>
       {text && <p className="mt-4 text-lg leading-relaxed text-white/55">{text}</p>}
     </div>
   );

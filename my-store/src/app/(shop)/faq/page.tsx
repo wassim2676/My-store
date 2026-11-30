@@ -32,8 +32,7 @@ export default async function FaqPage() {
         <Glow />
         <div className="relative mx-auto max-w-[1280px] px-4 pb-24 pt-16 sm:px-6 sm:pt-24 lg:px-8">
           <div className="mx-auto max-w-3xl text-center">
-            <p className="text-[12px] font-semibold uppercase tracking-[0.22em] text-amber-300/90">{t("eyebrow")}</p>
-            <h1 className="mt-5 font-serif text-[40px] font-semibold leading-[1.05] tracking-tight sm:text-6xl">{t("title")}</h1>
+            <h1 className="font-serif text-[40px] font-semibold leading-[1.05] tracking-tight sm:text-6xl">{t("title")}</h1>
             <p className="mx-auto mt-5 max-w-xl text-lg leading-relaxed text-white/55">{t("intro")}</p>
           </div>
           <div className="mt-12">

@@ -30,7 +30,7 @@ export default function VerifyEmailBanner({ email }: { email: string }) {
   };
 
   return (
-    <div className="mx-auto mb-6 flex max-w-5xl flex-col gap-3 rounded-2xl border border-amber-400/25 bg-amber-400/[0.06] px-4 py-3.5 sm:flex-row sm:items-center sm:justify-between">
+    <div className="flex flex-col gap-3 rounded-2xl border border-amber-400/25 bg-amber-400/[0.06] px-4 py-3.5 sm:flex-row sm:items-center sm:justify-between">
       <div className="flex min-w-0 items-start gap-3">
         <MailWarning className="mt-0.5 h-5 w-5 shrink-0 text-amber-300" />
         <div className="min-w-0 text-sm">

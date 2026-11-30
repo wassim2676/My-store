@@ -28,10 +28,7 @@ export default async function FeaturesPage() {
         <Glow />
         <div className="relative mx-auto grid max-w-[1280px] items-center gap-14 px-4 pb-20 pt-16 sm:px-6 sm:pt-24 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)] lg:px-8 lg:pb-28">
           <div>
-            <p className="inline-flex items-center gap-2 text-[12px] font-semibold uppercase tracking-[0.22em] text-amber-300/90">
-              <span className="h-px w-8 bg-amber-300/60" /> {t("hero.eyebrow")}
-            </p>
-            <h1 className="mt-6 font-serif text-[40px] font-semibold leading-[1.04] tracking-tight sm:text-6xl lg:text-[68px]">{t("hero.title")}</h1>
+            <h1 className="font-serif text-[40px] font-semibold leading-[1.04] tracking-tight sm:text-6xl lg:text-[68px]">{t("hero.title")}</h1>
             <p className="mt-7 max-w-xl text-lg leading-relaxed text-white/60 sm:text-xl">{t("hero.text")}</p>
             <div className="mt-10 flex flex-wrap gap-3">
               <Link href="/register" className="inline-flex items-center gap-2 rounded-full bg-amber-400 px-7 py-3.5 text-sm font-semibold text-black shadow-[0_10px_30px_-10px_rgba(245,184,0,0.6)] transition hover:bg-amber-300">

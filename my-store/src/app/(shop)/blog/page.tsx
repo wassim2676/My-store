@@ -117,8 +117,7 @@ export default async function BlogPage() {
             <section key={n.slug} className="mt-20" aria-labelledby={`net-${n.slug}`}>
               <div className="flex flex-wrap items-end justify-between gap-4 border-b border-white/[0.07] pb-5">
                 <div>
-                  <p className="text-[11px] font-bold uppercase tracking-[0.2em]" style={{ color: accent }}>{n.program}</p>
-                  <h2 id={`net-${n.slug}`} className="mt-1.5 font-serif text-2xl font-semibold sm:text-3xl">{n.name} affiliate guides</h2>
+                  <h2 id={`net-${n.slug}`} className="font-serif text-2xl font-semibold sm:text-3xl">{n.name} affiliate guides</h2>
                 </div>
                 <Link href={`/blog/network/${n.slug}`} className="inline-flex items-center gap-1.5 text-sm font-semibold transition hover:text-white" style={{ color: accent }}>
                   All {n.name} guides <ArrowUpRight className="h-4 w-4" />

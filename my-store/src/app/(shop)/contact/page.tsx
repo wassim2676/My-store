@@ -35,8 +35,7 @@ export default async function ContactPage() {
         <div className="relative mx-auto max-w-[1120px] px-4 pb-20 pt-16 sm:px-6 sm:pt-20 lg:pb-24">
           {/* 🎯 الرأس */}
           <div className="mx-auto max-w-2xl text-center">
-            <p className="text-[12px] font-semibold uppercase tracking-[0.22em] text-amber-300/90">{t("hero.eyebrow")}</p>
-            <h1 className="mt-4 font-serif text-4xl font-semibold leading-[1.08] tracking-tight sm:text-5xl">{t("hero.title")}</h1>
+            <h1 className="font-serif text-4xl font-semibold leading-[1.08] tracking-tight sm:text-5xl">{t("hero.title")}</h1>
             <p className="mx-auto mt-4 max-w-xl text-[17px] leading-relaxed text-white/55">{t("hero.text")}</p>
           </div>
 

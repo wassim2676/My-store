@@ -78,7 +78,6 @@ export default async function NetworkHubPage({ params }: Props) {
               {/* eslint-disable-next-line @next/next/no-img-element -- شعار SVG صغير */}
               <img src={`/brands/${n.slug}.svg`} alt={`${n.name} logo`} width={48} height={48} className="max-h-full max-w-full object-contain" />
             </span>
-            <p className="text-[11px] font-bold uppercase tracking-[0.2em]" style={{ color: accent }}>{n.program}</p>
           </div>
           <h1 className="mt-5 font-serif text-4xl font-semibold leading-tight tracking-tight sm:text-5xl">{n.hubTitle}</h1>
           <div className="mt-6 max-w-3xl space-y-4 text-lg leading-relaxed text-white/60">

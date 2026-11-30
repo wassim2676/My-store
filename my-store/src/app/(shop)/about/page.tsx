@@ -35,8 +35,7 @@ export default async function AboutPage() {
         <Glow />
         <div className="relative mx-auto max-w-[1280px] px-4 pb-16 pt-16 sm:px-6 sm:pt-24 lg:px-8">
           <div className="mx-auto max-w-3xl text-center">
-            <p className="text-[12px] font-semibold uppercase tracking-[0.22em] text-amber-300/90">{t("hero.eyebrow")}</p>
-            <h1 className="mt-5 font-serif text-[40px] font-semibold leading-[1.05] tracking-tight sm:text-6xl lg:text-[68px]">{t("hero.title")}</h1>
+            <h1 className="font-serif text-[40px] font-semibold leading-[1.05] tracking-tight sm:text-6xl lg:text-[68px]">{t("hero.title")}</h1>
             <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-white/60 sm:text-xl">{t("hero.text")}</p>
             <div className="mt-9 flex flex-wrap justify-center gap-3">
               <Link href="/features" className="inline-flex items-center gap-2 rounded-full bg-amber-400 px-7 py-3.5 text-sm font-semibold text-black shadow-[0_10px_30px_-10px_rgba(245,184,0,0.6)] transition hover:bg-amber-300">

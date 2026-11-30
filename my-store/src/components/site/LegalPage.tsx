@@ -68,7 +68,6 @@ export default async function LegalPage({ docKey }: { docKey: LegalKey }) {
       <header className="relative overflow-hidden border-b border-white/[0.06]">
         <div className="pointer-events-none absolute -top-40 left-1/2 h-[420px] w-[900px] max-w-[160vw] -translate-x-1/2 rounded-full bg-amber-500/[0.08] blur-[120px]" />
         <div className="relative mx-auto max-w-6xl px-4 pb-12 pt-14 sm:px-6 sm:pt-20">
-          <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-amber-300/90">{t(`${docKey}.eyebrow`)}</p>
           <h1 className="mt-4 font-serif text-4xl font-semibold tracking-tight sm:text-5xl">{t(`${docKey}.title`)}</h1>
           <p className="mt-4 max-w-2xl text-lg leading-relaxed text-white/55">{t(`${docKey}.intro`)}</p>
           <p className="mt-5 text-sm text-white/40">

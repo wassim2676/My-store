@@ -96,7 +96,7 @@ export function Inline({ text, accent }: { text: string; accent?: string }) {
           </a>
         ),
       );
-    } else if (m[4] !== undefined) nodes.push(<em key={k++} className="text-white/60">{m[4]}</em>);
+    } else if (m[4] !== undefined) nodes.push(<em key={k++} className="text-white/60 rtl:not-italic">{m[4]}</em>);
     last = m.index! + m[0].length;
   }
   if (last < text.length) nodes.push(text.slice(last));

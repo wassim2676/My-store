@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { prisma } from "@/lib/prisma";
 import { SITE_URL } from "@/lib/site";
 import { ARTICLES, NETWORKS } from "@/content/blog";
+import { HELP_ARTICLES } from "@/content/help";
 
 // 🗺️ خريطة الموقع: الصفحات العامة + صفحات المسوّقين المنشورة + عروضهم + مقالاتهم (تُحدَّث كل ساعة)
 export const revalidate = 3600;
@@ -31,7 +32,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.8,
     images: [`${SITE_URL}/blog/${a.slug}/cover.png`],
   }));
-  const statics = [...core, ...hubs, ...articles, ...legal];
+  // 🛟 مقالات مركز المساعدة
+  const help = HELP_ARTICLES.map((h) => ({ url: `${SITE_URL}/help/${h.slug}`, changeFrequency: "monthly" as const, priority: 0.5 }));
+  const statics = [...core, ...hubs, ...articles, ...help, ...legal];
 
   try {
     const pages = await prisma.landingPage.findMany({

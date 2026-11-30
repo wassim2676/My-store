@@ -138,15 +138,7 @@ export default async function BlogArticlePage({ params }: Props) {
             <ChevronRight className="h-3.5 w-3.5" />
             <span className="line-clamp-1 text-white/70">{a.kind}</span>
           </nav>
-
-          <div className="mt-7 flex flex-wrap items-center gap-2">
-            <span className="rounded-full px-3 py-1 text-[11px] font-bold uppercase tracking-[0.16em]" style={{ background: net.color, color: net.ink }}>{a.kind}</span>
-            <Link href={`/blog/network/${net.slug}`} className="rounded-full border border-white/15 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.16em] text-white/75 transition hover:border-white/30">
-              {net.program}
-            </Link>
-          </div>
-
-          <h1 className="mt-5 font-serif text-[34px] font-semibold leading-[1.12] tracking-tight sm:text-5xl">{a.title}</h1>
+          <h1 className="mt-7 font-serif text-[34px] font-semibold leading-[1.12] tracking-tight sm:text-5xl">{a.title}</h1>
           <p className="mt-5 max-w-3xl text-lg leading-relaxed text-white/60 sm:text-xl">{a.excerpt}</p>
 
           <div className="mt-7 flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-white/45">
@@ -199,8 +191,7 @@ export default async function BlogArticlePage({ params }: Props) {
 
             {/* 🚀 دعوة للعمل */}
             <aside className="relative mt-16 overflow-hidden rounded-3xl border border-amber-300/20 bg-gradient-to-br from-amber-300/[0.12] via-amber-300/[0.04] to-transparent p-8 sm:p-10">
-              <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-amber-300">Put this guide to work</p>
-              <h2 className="mt-3 font-serif text-2xl font-semibold sm:text-3xl">Build a {net.name} landing page in minutes</h2>
+              <h2 className="font-serif text-2xl font-semibold sm:text-3xl">Build a {net.name} landing page in minutes</h2>
               <p className="mt-3 max-w-xl text-white/60">
                 {SITE_NAME} turns your affiliate links into a fast, beautiful page with reviews, collections, built-in disclosure and click analytics. Free to start.
               </p>
@@ -246,7 +237,6 @@ async function DbPost({ slug }: { slug: string }) {
         <nav className="mb-8 flex items-center gap-1.5 text-sm text-white/45">
           <Link href="/blog" className="hover:text-white">Blog</Link> <ChevronRight className="h-3.5 w-3.5" /> <span className="line-clamp-1 text-white/70">{post.title}</span>
         </nav>
-        {post.category && <span className="text-xs font-bold uppercase tracking-[0.18em] text-amber-300">{post.category}</span>}
         <h1 className="mt-3 font-serif text-3xl font-semibold leading-tight sm:text-5xl">{post.title}</h1>
         {post.publishedAt && <p className="mt-4 text-sm text-white/45">{post.authorName} · {post.publishedAt.toLocaleDateString("en-US")}</p>}
         <figure className="mt-8 overflow-hidden rounded-3xl border border-white/[0.07]">
